@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "喷涂机器人招投标商机查询"
+display_name_en: "Spraying Robot Tender Opportunity Search"
+short_description: "发现喷涂机器人招投标线索并依据公告核验"
+description: "查询喷涂机器人招投标公告，区分整机、喷涂系统集成和运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $spraying-robot-procurement-radar 查找喷涂机器人招投标线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天喷涂机器人采购公告，先看第1页。"
+  - "查江苏喷涂机器人项目，区分整机、喷涂系统集成和运维。"
+  - "分析近6个月喷涂机器人采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide spraying robot procurement notices from the past 30 days, starting with page one."
+  - "Find spraying robot projects in Jiangsu, distinguishing robots, spraying system integration and maintenance."
+  - "Analyze the regional distribution of spraying robot procurement notices over six months, stating sample limits."
+interface:
+  display_name: "喷涂机器人招投标商机查询"
+  short_description: "发现喷涂机器人招投标线索并依据公告核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $spraying-robot-procurement-radar 查找喷涂机器人招投标线索。"
